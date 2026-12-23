@@ -50,7 +50,7 @@ gradle assemble
 gradle tasks --all
 ```
 
-The publishing plugin configures Android library publications with source and Javadoc artifacts. Validate the generated POMs and publications before the first release. Also decide and add the project's open-source license before publishing; license metadata is intentionally not asserted by this initial configuration.
+The publishing plugin configures Android library publications with source and Javadoc artifacts. Validate the generated POMs and publications before the first release. The repository includes an Apache License 2.0 `LICENSE` file, and each module POM declares the same license. Review third-party dependency licenses before release.
 
 ## Release process
 
