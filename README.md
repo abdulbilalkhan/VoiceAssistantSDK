@@ -9,6 +9,9 @@ Kotlin-first, Java-interoperable Android voice assistant SDK.
 - `voiceassistant-audio`: platform AEC, noise suppression and AGC controls.
 - `voiceassistant-ai`: provider-neutral coroutine-based AI contract.
 
+## License
+This project is licensed under the [Apache License 2.0](LICENSE).
+
 ## Requirements
 - Android minSdk 23; compileSdk 36
 - JDK 17
